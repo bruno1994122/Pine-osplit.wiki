@@ -10,4 +10,4 @@ from colorama import Fore,Style
 import os
 ```
 ### links:
-Nenhum por enquanto.
+[Como Fazer um prompt](Apps #2:como fazer um prompt.md)

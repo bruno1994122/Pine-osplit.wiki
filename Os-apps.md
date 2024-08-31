@@ -5,7 +5,8 @@ Os aplicativos são bem difíceis de fazer, mas vamos lá!
 O `import` é preciso para importar algumas coisas.
 #### Importando.
 Vamos fazer isso pelo replit:
-``python
+```python
 from colorama import Fore,Style
-import os``
+import os```
+
 Esse é um exemplo.

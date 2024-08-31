@@ -7,6 +7,7 @@ O `import` é preciso para importar algumas coisas.
 Vamos fazer isso pelo replit:
 ```python
 from colorama import Fore,Style
-import os```
+import os
+```
 ### links:
 Nenhum por enquanto.

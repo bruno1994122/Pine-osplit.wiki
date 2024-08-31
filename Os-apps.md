@@ -10,4 +10,4 @@ from colorama import Fore,Style
 import os
 ```
 ### links:
-[Como Fazer um prompt](Apps #2:como fazer um prompt.md)
+[Como Fazer um prompt](https://github.com/bruno1994122/Pine-osplit/wiki/Apps-%232:como-fazer-um-prompt)

@@ -8,5 +8,5 @@ Vamos fazer isso pelo replit:
 ```python
 from colorama import Fore,Style
 import os```
-
-Esse é um exemplo.
+### links:
+Nenhum por enquanto.
